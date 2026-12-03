@@ -1,0 +1,12 @@
+=== PRODUCTOS ORDENADOS POR CLIENTE (ORDENES ACEPTADAS) ===
+Cliente 10:
+  - [101] Teclado Mecanico: 1
+  - [102] Mouse Inalambrico: 2
+  - [104] Cable HDMI 2m: 1
+Cliente 20:
+  - [101] Teclado Mecanico: 1
+  - [103] Monitor 24 Pulg: 2
+  - [105] Webcam Full HD: 2
+Cliente 30:
+  - [102] Mouse Inalambrico: 1
+  - [104] Cable HDMI 2m: 1
